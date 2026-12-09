@@ -1,144 +1,25 @@
 {
-  "id": "./index.html",
-  "name": "Galmee Herregaa - Financial Tracker",
-  "short_name": "Galmee",
-  "description": "Bilingual daily income and expense tracking bookkeeping app with persistent offline storage, CSV export, and OTP verification.",
+  "name": "Awash Ride",
+  "short_name": "Awash Ride",
+  "description": "Adama City Ride-Hailing, Wallet Top-Up & Mobility App",
   "start_url": "./index.html",
   "scope": "./",
-  "lang": "am",
-  "dir": "ltr",
   "display": "standalone",
-  "display_override": [
-    "window-controls-overlay",
-    "standalone",
-    "minimal-ui"
-  ],
   "orientation": "portrait",
-  "background_color": "#f8fafc",
-  "theme_color": "#4f46e5",
-  "categories": [
-    "finance",
-    "business",
-    "productivity"
-  ],
+  "background_color": "#108a3e",
+  "theme_color": "#108a3e",
   "icons": [
     {
-      "src": "./icon-192.png",
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%23108a3e'/%3E%3Cpath d='M96 34c-29 0-52 23-52 52 0 38 52 72 52 72s52-34 52-72c0-29-23-52-52-52zm0 72a20 20 0 1 1 0-40 20 20 0 0 1 0 40z' fill='%23ffffff'/%3E%3C/svg%3E",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
     },
     {
-      "src": "./icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "maskable"
-    },
-    {
-      "src": "./icon-512.png",
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23108a3e'/%3E%3Cpath d='M256 90c-77 0-138 61-138 138 0 102 138 192 138 192s138-90 138-192c0-77-61-138-138-138zm0 192a54 54 0 1 1 0-108 54 54 0 0 1 0 108z' fill='%23ffffff'/%3E%3C/svg%3E",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
-  ],
-  "screenshots": [
-    {
-      "src": "./screenshot-mobile.png",
-      "sizes": "540x720",
-      "type": "image/png",
-      "form_factor": "narrow",
-      "label": "Galmee Herregaa Mobile Financial Dashboard"
-    },
-    {
-      "src": "./screenshot-wide.png",
-      "sizes": "1280x720",
-      "type": "image/png",
-      "form_factor": "wide",
-      "label": "Galmee Herregaa Desktop & Tablet Dashboard"
-    }
-  ],
-  "prefer_related_applications": false,
-  "related_applications": [
-    {
-      "platform": "webapp",
-      "url": "./manifest.json",
-      "id": "com.galmeeherregaa.tracker"
-    }
-  ],
-  "iarc_rating_id": "e84b072d-71b3-4d3e-86ae-31a8ce4e53b7",
-  "scope_extensions": [
-    {
-      "origin": "https://*.github.io"
-    }
-  ],
-  "file_handlers": [
-    {
-      "action": "./index.html",
-      "accept": {
-        "text/csv": [
-          ".csv"
-        ],
-        "application/json": [
-          ".json"
-        ]
-      }
-    }
-  ],
-  "protocol_handlers": [
-    {
-      "protocol": "web+galmee",
-      "url": "./index.html?entry=%s"
-    }
-  ],
-  "share_target": {
-    "action": "./index.html",
-    "method": "GET",
-    "params": {
-      "title": "desc",
-      "text": "amount"
-    }
-  },
-  "launch_handler": {
-    "client_mode": [
-      "focus-existing",
-      "auto"
-    ]
-  },
-  "edge_side_panel": {
-    "preferred_width": 480
-  },
-  "shortcuts": [
-    {
-      "name": "Add Transaction",
-      "short_name": "Add",
-      "description": "Record a new income or expense",
-      "url": "./index.html#txForm",
-      "icons": [
-        {
-          "src": "./icon-192.png",
-          "sizes": "192x192",
-          "type": "image/png"
-        }
-      ]
-    },
-    {
-      "name": "Search History",
-      "short_name": "Search",
-      "description": "Search transaction records",
-      "url": "./index.html#searchInput",
-      "icons": [
-        {
-          "src": "./icon-192.png",
-          "sizes": "192x192",
-          "type": "image/png"
-        }
-      ]
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
     }
   ]
 }
