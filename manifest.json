@@ -1,25 +1,9 @@
 {
-  "name": "Awash Ride",
-  "short_name": "Awash Ride",
-  "description": "Adama City Ride-Hailing, Wallet Top-Up & Mobility App",
+  "name": "EthioRide — Rider, Driver & Admin",
+  "short_name": "EthioRide",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#108a3e",
-  "theme_color": "#108a3e",
-  "icons": [
-    {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%23108a3e'/%3E%3Cpath d='M96 34c-29 0-52 23-52 52 0 38 52 72 52 72s52-34 52-72c0-29-23-52-52-52zm0 72a20 20 0 1 1 0-40 20 20 0 0 1 0 40z' fill='%23ffffff'/%3E%3C/svg%3E",
-      "sizes": "192x192",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23108a3e'/%3E%3Cpath d='M256 90c-77 0-138 61-138 138 0 102 138 192 138 192s138-90 138-192c0-77-61-138-138-138zm0 192a54 54 0 1 1 0-108 54 54 0 0 1 0 108z' fill='%23ffffff'/%3E%3C/svg%3E",
-      "sizes": "512x512",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
+  "background_color": "#0f766e",
+  "theme_color": "#0f766e"
 }
